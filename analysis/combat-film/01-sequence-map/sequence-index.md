@@ -2,17 +2,20 @@
 
 | Ordre fichier | Sequence ID | Clip ID | Durée | Participants visibles | Main action / contenu observable | Continuité entrante | Continuité sortante | État |
 |---:|---|---|---:|---|---|---|---|---|
-| 1 | SEQ-001 | SCENE-001 | TBD | TBD | TBD | TBD | TBD | En attente du fichier visuel |
-| 2 | SEQ-002 | SCENE-002 | TBD | TBD | TBD | TBD | TBD | En attente du fichier visuel |
-| 3 | SEQ-003 | SCENE-003 | 2,400 s | Aucun personnage visible | Insert macro sur des plaques facettées sombres, raccords, accents lumineux ocre, traverses dorées et plaque à rivets ; objet non identifié | Inconnue — SCENE-002 non analysée | Inconnue — SCENE-004 non analysée | Dossier visuel initial documenté ; audio non interprété |
-| 4 | SEQ-004 | SCENE-004 | 0,767 s | Un combattant visible | Reveal progressif d'un personnage armé, cheveux noirs/rouges, vêtement violet, arme claire en diagonale ; pas d'attaque montrée | SCENE-003 : ressemblance chromatique/géométrique non prouvée comme raccord | Inconnue — SCENE-005 non analysée | Dossier visuel initial documenté ; audio non interprété |
-| 5 | SEQ-005 | SCENE-005 | 6,200 s | Deux combattants visibles | Approche, échanges d'armes, trails rouges et cyan, impacts graphiques, déplacement/chute apparente du combattant B | SCENE-004 : continuité visuelle forte du combattant A | Inconnue — SCENE-006 non analysée | Dossier documenté ; planche visuelle en génération |\n| 6 | SEQ-006 | SCENE-006 | 0,967 s | Insert facial d'un personnage possible ; jambes d'un personnage non attribué | Très gros plan facial d'une image, puis plan bas d'alternance des appuis et impact/poussière au sol | SCENE-005 : surface bleu-gris cohérente ; identité du visage et des jambes non prouvée | À vérifier avec SCENE-007 | Dossier documenté ; planche visuelle en génération |\n| 7–24 | SEQ-007 à SEQ-024 | SCENE-007 à SCENE-024 | TBD | TBD | TBD | TBD | TBD | En attente des fichiers visuels |
+| 1 | SEQ-001 | SCENE-001 | TBD | TBD | TBD | TBD | TBD | Analyse de scène en attente |
+| 2 | SEQ-002 | SCENE-002 | TBD | TBD | TBD | TBD | TBD | Analyse de scène en attente |
+| 3 | SEQ-003 | SCENE-003 | 2,400 s | Aucun personnage visible | Insert macro de panneaux facettés sombres, raccords, accents lumineux ocre, traverses dorées et plaque à rivets ; objet non identifié | Inconnue — SCENE-002 non analysée | Ressemblance de palette avec SCENE-004, raccord non démontré | Dossier analytique et repères visuels déposés |
+| 4 | SEQ-004 | SCENE-004 | 0,767 s | Un combattant visible | Reveal progressif d'un personnage armé, cheveux noirs/rouges, vêtement violet, arme claire ; pas d'attaque montrée | SCENE-003 : ressemblance chromatique/géométrique, pas de raccord démontré | Continuité visuelle forte avec SCENE-005 | Dossier analytique et repères visuels déposés |
+| 5 | SEQ-005 | SCENE-005 | 6,200 s | Deux combattants visibles | Approche, échanges d'armes, trails rouges et cyan, flashes, déplacement/chute apparente de B | SCENE-004 : continuité visuelle forte de A | SCENE-006 : sol bleu-gris cohérent ; suite d'action incertaine | Dossier analytique et repères visuels déposés |
+| 6 | SEQ-006 | SCENE-006 | 0,967 s | Insert facial d'identité possible ; jambes non attribuées | Gros plan facial d'une image, puis plan bas d'alternance des appuis et accent de poussière au sol | SCENE-005 : surface cohérente ; identité du visage et des jambes non prouvée | SCENE-007 : surface similaire et ouverture au ras du sol ; lien corporel incertain | Dossier analytique et repères visuels déposés |
+| 7 | SEQ-007 | SCENE-007 | 9,967 s | Deux combattants visuellement cohérents avec A/B précédents | Reveal des yeux multioculaires de A, reprise du duel, cape olive de B, posture basse au sol, sourire/œil de A, attaque finale rouge-blanc et occultation | SCENE-005 : continuité visuelle forte des deux combattants ; SCENE-006 : surface similaire mais raccord de corps non établi | Inconnue — SCENE-008 non analysée ; fin presque blanche | Dossier analytique, planche-contact et six images-clés déposés |
+| 8–24 | SEQ-008 à SEQ-024 | SCENE-008 à SCENE-024 | TBD | TBD | TBD | TBD | TBD | Analyse de scène en attente |
 
 ## Ordre et interprétation
 
-L'ordre numérique ci-dessus est l'ordre des noms de fichiers, pas encore un ordre narratif établi. Les frontières entre clips peuvent couper une action en cours, contenir des recouvrements d'images, ou correspondre à un montage non linéaire. Ces relations ne seront déterminées qu'après analyse de clips adjacents.
+L'ordre numérique des noms de fichiers est l'ordre de référence du traitement, pas encore une chronologie narrative entièrement validée. SCENE-003 à SCENE-007 ont été documentées avant SCENE-001 et SCENE-002 parce que leurs fichiers ont été transmis en premier. Les liens de continuité sont indiqués comme observés, probables ou inconnus selon les éléments réellement visibles.
 
-SCENE-003 a été documentée en premier dans cette session parce que le fichier 003 a été téléversé. Cela ne remplace pas la priorité de traitement des clips 001 puis 002.
+Des planches-contact et images-clés sont générées automatiquement pour les MP4 à la racine du dépôt. Elles servent de navigation visuelle ; elles ne remplacent pas les registres d'événements et les réserves d'incertitude des dossiers SCENE-XXX.
 
 ## Questions au niveau séquence
 - Quel est l'état de l'action au début et à la fin de chaque clip ?
@@ -20,4 +23,5 @@ SCENE-003 a été documentée en premier dans cette session parce que le fichier
 - Les frontières entre clips coupent-elles un mouvement en cours ?
 - Existe-t-il des images dupliquées ou chevauchantes entre clips ?
 - La direction écran ou l'axe d'action change-t-il ?
-- Les accents lumineux et pièces mécaniques de SCENE-003 sont-ils identifiables dans les plans plus larges ?
+- Les motifs macro de SCENE-003 peuvent-ils être raccordés à un accessoire visible dans les plans plus larges ?
+- Que révèle SCENE-008 après l'occultation blanche de SCENE-007 ?
