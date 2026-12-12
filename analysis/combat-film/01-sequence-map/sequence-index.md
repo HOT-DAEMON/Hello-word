@@ -5,7 +5,7 @@
 | 1 | SEQ-001 | SCENE-001 | TBD | TBD | TBD | TBD | TBD | En attente du fichier visuel |
 | 2 | SEQ-002 | SCENE-002 | TBD | TBD | TBD | TBD | TBD | En attente du fichier visuel |
 | 3 | SEQ-003 | SCENE-003 | 2,400 s | Aucun personnage visible | Insert macro sur des plaques facettées sombres, raccords, accents lumineux ocre, traverses dorées et plaque à rivets ; objet non identifié | Inconnue — SCENE-002 non analysée | Inconnue — SCENE-004 non analysée | Dossier visuel initial documenté ; audio non interprété |
-| 4 | SEQ-004 | SCENE-004 | TBD | TBD | TBD | TBD | TBD | En attente du fichier visuel |
+| 4 | SEQ-004 | SCENE-004 | 0,767 s | Un combattant visible | Reveal progressif d'un personnage armé, cheveux noirs/rouges, vêtement violet, arme claire en diagonale ; pas d'attaque montrée | SCENE-003 : ressemblance chromatique/géométrique non prouvée comme raccord | Inconnue — SCENE-005 non analysée | Dossier visuel initial documenté ; audio non interprété |
 | 5–24 | SEQ-005 à SEQ-024 | SCENE-005 à SCENE-024 | TBD | TBD | TBD | TBD | TBD | En attente des fichiers visuels |
 
 ## Ordre et interprétation
