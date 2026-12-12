@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#090a0d"/>
+<rect y="540" width="1280" height="180" fill="#444b58"/>
+<g fill="#657080"><rect x="75" y="0" width="34" height="540"/><rect x="1080" y="0" width="42" height="540"/><rect x="895" y="0" width="26" height="540"/></g>
+<path d="M-30 400 C160 300 270 360 410 300 C570 210 690 250 830 170 C960 110 1040 170 1200 70 L1110 260 L960 330 L820 310 L690 410 L520 470 L330 560 L90 540Z" fill="#f2f1ed" stroke="#bfc5cc" stroke-width="8"/>
+<g fill="none" stroke="#f7f4ef" stroke-width="18" stroke-linecap="round"><path d="M-10 460 Q270 330 470 370 T860 260"/><path d="M140 530 Q400 460 620 420 T1020 270"/></g>
+<g fill="#7a8391" stroke="#15171c" stroke-width="8"><path d="M610 470 L660 335 L715 330 L750 475Z"/><path d="M780 450 L810 300 L870 295 L900 470Z"/></g>
+<path d="M620 360 Q760 220 920 330 Q820 450 700 450Z" fill="#7560a0" stroke="#17151e" stroke-width="10"/>
+<path d="M800 320 Q880 180 1030 260 L980 390 Q900 370 800 320Z" fill="#71803a" stroke="#17151e" stroke-width="10"/>
+<path d="M470 520 Q700 300 980 250" fill="none" stroke="#f06478" stroke-width="12"/>
+<path d="M740 170 Q930 80 1080 190 Q1000 330 930 500" fill="none" stroke="#39bde9" stroke-width="38" stroke-linecap="round"/>
+<g fill="#fff"><circle cx="510" cy="270" r="10"/><circle cx="560" cy="235" r="7"/><circle cx="1040" cy="430" r="12"/><circle cx="450" cy="490" r="8"/></g>
+<g fill="#fff" font-family="sans-serif"><text x="40" y="55" font-size="28">SCENE-009 — SCHÉMA SPATIAL (non photographique)</text><text x="40" y="95" font-size="18">Masse blanche dominante • deux silhouettes • trails rose/rouge • accent cyan</text></g>
+</svg>
