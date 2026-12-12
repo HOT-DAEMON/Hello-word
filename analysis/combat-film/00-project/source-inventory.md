@@ -9,8 +9,8 @@ Les clips source sont à la racine du dépôt. Inventaire relevé depuis l'API G
 | 3 | [testvideo-scene-003.mp4](../../../testvideo-scene-003.mp4) | 754389 | Présent sur master | Analysé — dossier SCENE-003 créé |
 | 4 | [testvideo-scene-004.mp4](../../../testvideo-scene-004.mp4) | 225357 | Présent sur master | Analysé — dossier SCENE-004 créé |
 | 5 | [testvideo-scene-005.mp4](../../../testvideo-scene-005.mp4) | 1790086 | Présent sur master | Analysé — dossier SCENE-005 créé |
-| 6 | [testvideo-scene-006.mp4](../../../testvideo-scene-006.mp4) | 195642 | Présent sur master | Analysé — dossier SCENE-006 créé ; planche visuelle en génération |
-| 7 | [testvideo-scene-007.mp4](../../../testvideo-scene-007.mp4) | 3100164 | Présent sur master | En attente d'accès visuel au MP4 |
+| 6 | [testvideo-scene-006.mp4](../../../testvideo-scene-006.mp4) | 195642 | Présent sur master | Analysé — dossier SCENE-006 créé ; planche et images-clés déposées |
+| 7 | [testvideo-scene-007.mp4](../../../testvideo-scene-007.mp4) | 3100164 | Présent sur master | Analysé — dossier SCENE-007 créé ; planche et images-clés déposées |
 | 8 | [testvideo-scene-008.mp4](../../../testvideo-scene-008.mp4) | 325674 | Présent sur master | En attente d'accès visuel au MP4 |
 | 9 | [testvideo-scene-009.mp4](../../../testvideo-scene-009.mp4) | 437269 | Présent sur master | En attente d'accès visuel au MP4 |
 | 10 | [testvideo-scene-010.mp4](../../../testvideo-scene-010.mp4) | 131327 | Présent sur master | En attente d'accès visuel au MP4 |
