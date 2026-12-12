@@ -4,9 +4,9 @@ Les clips source sont à la racine du dépôt. Inventaire relevé depuis l'API G
 
 | Ordre | Clip source | Taille (octets) | État de la source | État de l'analyse |
 |---:|---|---:|---|---|
-| 1 | [testvideo-scene-001.mp4](../../../testvideo-scene-001.mp4) | 79543 | Présent sur master | En attente d'accès visuel au MP4 |
-| 2 | [testvideo-scene-002.mp4](../../../testvideo-scene-002.mp4) | 238725 | Présent sur master | En attente d'accès visuel au MP4 |
-| 3 | [testvideo-scene-003.mp4](../../../testvideo-scene-003.mp4) | 754389 | Présent sur master | En attente d'accès visuel au MP4 |
+| 1 | [testvideo-scene-001.mp4](../../../testvideo-scene-001.mp4) | 79543 | Présent sur master | En attente de téléversement visuel |
+| 2 | [testvideo-scene-002.mp4](../../../testvideo-scene-002.mp4) | 238725 | Présent sur master | En attente de téléversement visuel |
+| 3 | [testvideo-scene-003.mp4](../../../testvideo-scene-003.mp4) | 754389 | Présent sur master | Analysé — dossier SCENE-003 créé |
 | 4 | [testvideo-scene-004.mp4](../../../testvideo-scene-004.mp4) | 225357 | Présent sur master | En attente d'accès visuel au MP4 |
 | 5 | [testvideo-scene-005.mp4](../../../testvideo-scene-005.mp4) | 1790086 | Présent sur master | En attente d'accès visuel au MP4 |
 | 6 | [testvideo-scene-006.mp4](../../../testvideo-scene-006.mp4) | 195642 | Présent sur master | En attente d'accès visuel au MP4 |
@@ -31,10 +31,10 @@ Les clips source sont à la racine du dépôt. Inventaire relevé depuis l'API G
 
 ## Ordre de traitement
 
-Traiter les clips dans l'ordre numérique croissant. Terminer et vérifier le dossier analytique de chaque clip avant de passer au suivant. Conserver les relations de continuité avec les clips précédents.
+L'ordre de référence demeure l'ordre numérique croissant. SCENE-003 a été documentée avant 001 et 002 uniquement parce que le fichier 003 a été téléversé dans la conversation. Reprendre ensuite avec 001, puis 002 ; ne pas considérer l'ordre de traitement effectif comme une chronologie narrative validée.
 
-## Limite d'accès actuelle
+## Accès aux sources
 
-Le lecteur GitHub connecté permet de lister les fichiers et de récupérer du texte UTF-8, mais rejette le binaire MP4 comme contenu non UTF-8. La scène 001 n'a donc pas encore été observée ni analysée visuellement. Ne pas déduire le contenu d'une scène à partir du nom du fichier ou de ses seules métadonnées. Il faut joindre la vidéo directement dans la conversation, ou fournir une planche de captures d'images accessible, pour permettre une analyse fondée sur les images.
+Les MP4 binaires de la racine sont accessibles en tant que fichiers GitHub, mais le lecteur de texte du connecteur ne peut pas les décoder comme UTF-8. Les fichiers téléversés directement dans la conversation peuvent être analysés image par image. Ne pas déduire le contenu d'une scène à partir de son nom ou de ses seules métadonnées.
 
 Nombre de clips inventoriés : 24.
