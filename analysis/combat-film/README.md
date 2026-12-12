@@ -133,3 +133,7 @@ A scene is complete only when:
 10. Run the completeness checklist and mark unresolved items rather than filling gaps with guesses.
 
 The source video remains the evidence archive. This documentation is the durable analytical record; it should make repeated viewing unnecessary for understanding documented facts, while preserving source references for audit and uncertainty resolution.
+
+## Visual evidence assets
+
+Open [the visual-assets index](visual-assets-index.md) for repository-hosted contact sheets and keyframes for the source clips. The sheets are generated from the MP4 files; scene descriptions remain in each SCENE-XXX dossier.

@@ -1,5 +1,7 @@
 # Vue d'ensemble — SCENE-003
 
+
+> Repères visuels et planche-contact : [ouvrir les images de la scène](assets/visual-evidence.md)
 ## Identification
 - **Source :** [testvideo-scene-003.mp4](../../../../testvideo-scene-003.mp4)
 - **Durée :** 2,400 s

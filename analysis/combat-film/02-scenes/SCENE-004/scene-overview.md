@@ -1,5 +1,7 @@
 # Vue d'ensemble — SCENE-004
 
+
+> Repères visuels et planche-contact : [ouvrir les images de la scène](assets/visual-evidence.md)
 ## Identification
 - **Source :** [testvideo-scene-004.mp4](../../../../testvideo-scene-004.mp4)
 - **Taille du fichier :** 225 357 octets
