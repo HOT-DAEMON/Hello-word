@@ -1,0 +1,23 @@
+# Scene completeness checklist
+
+- [ ] Source clip metadata recorded.
+- [ ] Whole scene reviewed before detailed analysis.
+- [ ] Every shot, cut, transition, and shot duration recorded.
+- [ ] Full composition and detail views both documented.
+- [ ] Every meaningful action decomposed into atomic events.
+- [ ] Start/end state and intermediate transitions recorded.
+- [ ] Timing, rhythm, pauses, overlaps, and accents documented.
+- [ ] Speed, acceleration, deceleration, and easing described with confidence labels.
+- [ ] Screen-space positions, depth ordering, trajectories, and landmarks recorded.
+- [ ] Character-to-character and character-to-environment relationships documented.
+- [ ] Attack, defense, contact/miss, impact, reaction, and recovery documented.
+- [ ] Camera framing, angle, movement, and shot succession documented.
+- [ ] VFX origin, path, timing, layering, color, opacity, and decay documented.
+- [ ] Lighting, shadows, blur, smear, compositing, and depth cues documented.
+- [ ] Hair, clothing, props, debris, and other secondary motion documented.
+- [ ] Sound/music analyzed only if audio is supplied and audible.
+- [ ] Continuity with preceding/following clips checked.
+- [ ] Observations separated from estimates, inferences, and hypotheses.
+- [ ] Unknowns and evidence gaps explicitly listed.
+- [ ] Engine requirements and validation scenarios extracted.
+- [ ] Final pass confirms the written account is independently understandable.
