@@ -28,5 +28,9 @@ La scène passe d'un gros plan/occlusion dominé par la forme olive à un reveal
 - [Effets et rendu](effects-and-rendering.md) · [Impact visuel](visual-impact-and-expression.md)
 - [Relations](continuity-and-relations.md) · [Audio](audio-and-sound.md) · [Inconnues](unresolved-questions.md)
 
+## Tracking et captures
+- [Tracking quantitatif (passe 1)](quantitative-tracking.md)
+- [Planche-contact des 25 images](assets/contact-sheet-25-frames.jpg) — aperçu réduit de repérage ; les captures pleine résolution restent à déposer.
+
 ## Limite documentaire
 Les 25 images ont été extraites et examinées. Le registre décrit chacune d'elles. Les assets binaires de captures doivent encore être transférés dans le dépôt ; aucune capture n'est déclarée déposée tant que son fichier n'est pas vérifié sur GitHub.
