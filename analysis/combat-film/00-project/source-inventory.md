@@ -7,7 +7,7 @@ Les clips source sont à la racine du dépôt. Inventaire relevé depuis l'API G
 | 1 | [testvideo-scene-001.mp4](../../../testvideo-scene-001.mp4) | 79543 | Présent sur master | En attente de téléversement visuel |
 | 2 | [testvideo-scene-002.mp4](../../../testvideo-scene-002.mp4) | 238725 | Présent sur master | En attente de téléversement visuel |
 | 3 | [testvideo-scene-003.mp4](../../../testvideo-scene-003.mp4) | 754389 | Présent sur master | Analysé — dossier SCENE-003 créé |
-| 4 | [testvideo-scene-004.mp4](../../../testvideo-scene-004.mp4) | 225357 | Présent sur master | En attente d'accès visuel au MP4 |
+| 4 | [testvideo-scene-004.mp4](../../../testvideo-scene-004.mp4) | 225357 | Présent sur master | Analysé — dossier SCENE-004 créé |
 | 5 | [testvideo-scene-005.mp4](../../../testvideo-scene-005.mp4) | 1790086 | Présent sur master | En attente d'accès visuel au MP4 |
 | 6 | [testvideo-scene-006.mp4](../../../testvideo-scene-006.mp4) | 195642 | Présent sur master | En attente d'accès visuel au MP4 |
 | 7 | [testvideo-scene-007.mp4](../../../testvideo-scene-007.mp4) | 3100164 | Présent sur master | En attente d'accès visuel au MP4 |
