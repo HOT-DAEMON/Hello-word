@@ -122,7 +122,7 @@ def process(source: Path, repo_root: Path, max_samples: int, keyframe_count: int
     ]
     for timestamp, frame_number, filename in key_rows:
         md.append(f"| {timestamp:.3f} s | {frame_number} | [Ouvrir l'image]({f'keyframes/{filename}'}) |")
-    (out_dir / "visual-evidence.md").write_text("\n".join(md) + "\\n", encoding="utf-8")
+    (out_dir / "visual-evidence.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
     overview = repo_root / "analysis" / "combat-film" / "02-scenes" / f"SCENE-{scene}" / "scene-overview.md"
     if overview.exists():
@@ -132,7 +132,7 @@ def process(source: Path, repo_root: Path, max_samples: int, keyframe_count: int
             lines = text.splitlines()
             insert_at = 1 if lines and lines[0].startswith("# ") else 0
             lines[insert_at + 1:insert_at + 1] = ["", link]
-            overview.write_text("\n".join(lines) + "\\n", encoding="utf-8")
+            overview.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return scene, f"{meta['duration']:.3f}s, {meta['frames']} frames, {len(samples)} previews"
 
 
@@ -163,7 +163,7 @@ def main() -> None:
     for scene, summary in rows:
         index.append(f"| [SCENE-{scene}](02-scenes/SCENE-{scene}/assets/visual-evidence.md) | {summary} |")
     (repo_root / "analysis" / "combat-film" / "visual-assets-index.md").write_text(
-        "\n".join(index) + "\\n", encoding="utf-8"
+        "\n".join(index) + "\n", encoding="utf-8"
     )
 
     readme = repo_root / "analysis" / "combat-film" / "README.md"
